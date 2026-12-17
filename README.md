@@ -11,6 +11,11 @@ Each system has two energy labels, a correlated one-particle density matrix and 
 | [CC200_dataset.csv](CC200_dataset.csv) | Reference energies, spin populations, inversion method and density error for systems 001–200 |
 | [molecule_mapping.txt](molecule_mapping.txt) | System IDs, species, charges, multiplicities and geometry source IDs |
 | [CC200_structures.zip](CC200_structures.zip) | One XYZ file per system, in ångström |
+| [iKS_potentials/](iKS_potentials/) | Inverse XC and full KS potential matrices in the QZ AO basis, one NPZ file per system |
+| [CC_derived_KS_AO_density_matrices/](CC_derived_KS_AO_density_matrices/) | Spin-summed inverse KS density matrices in the numbered `Paoks` files |
+| [metadata/](metadata/) | AO labels, basis definitions, nuclear repulsion, electronic energies and inversion diagnostics |
+| [CC200_diagnostics.csv](CC200_diagnostics.csv) | Spin diagnostics, triples corrections, grid levels and numerical residuals |
+| [DATA_FORMAT.md](DATA_FORMAT.md) | Array definitions, conventions and a NumPy example |
 | [public_sources.csv](public_sources.csv) | Geometry provenance, vertical ionizations, composition groups and benchmark overlaps |
 | [ATTRIBUTION.md](ATTRIBUTION.md) | Original sources, citations, changes and licensing information |
 
@@ -54,11 +59,32 @@ Here $D_s$ is the spin-summed density matrix reconstructed from the QZ inverse o
 
 The structure archive contains `001.xyz` through `200.xyz`. Preserve the atom order when constructing AO integrals. Repeated formulas can refer to different geometries, charges or spin states. Use the system ID for joins and [composition groups](public_sources.csv) to keep related samples together in a data split.
 
+## Inverse KS potentials
+
+The files preserve the AO matrix elements of the local potentials. For example, [062](iKS_potentials/062.npz) is PN and [181](iKS_potentials/181.npz) is CS⁺. The open-shell arrays have separate α and β blocks.
+
+```python
+import numpy as np
+
+with np.load("iKS_potentials/181.npz", allow_pickle=False) as data:
+    vxc_alpha, vxc_beta = data["v_xc"]
+    fock = data["kinetic"] + data["v_s"]
+    overlap = data["overlap"]
+```
+
+The potential gauge is the one used in the inversion. The [format guide](DATA_FORMAT.md) describes the Hartree convention, finite-basis limitations, and how to verify the KS eigenproblem.
+
 ## Reference methods
 
 Closed shells use RHF and restricted CCSD(T). Open shells use UHF and UCCSD(T). The correlated QZ density is an unrelaxed, Λ-based one-particle density matrix. Single-electron systems use the HF limit. Two-electron systems have a zero triples contribution.
 
 KSPies regularized Wu–Yang inversion with a PBE guide was used for the 100 closed shells. GradSCF used spin-density matching for 86 open shells and fixed-spin Fermi occupations at 100 K for 14. The finite-temperature cases use the same electronic energy definition as the integer cases.
+
+### Scope and diagnostics
+
+The acceptance threshold for relative density L2 error is 0.001 for closed shells and 0.012 for open shells. Closed-shell recovery used extra tight auxiliary functions on third-period atoms. The orbital basis was unchanged. Each [metadata file](metadata/) records the accepted method and its diagnostics.
+
+The HF reference may be spin contaminated. For example, the QZ UHF reference for CS⁺ (181) has ⟨S²⟩ = 1.476 for a target doublet (0.75). The table reports the UHF-based result consistently for open shells. The density fit and KS eigenproblem checks do not certify the accuracy of the underlying many-electron state. Inspect the spin and density diagnostics when selecting systems.
 
 ## Citation and provenance
 
