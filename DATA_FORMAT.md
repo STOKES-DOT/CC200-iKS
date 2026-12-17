@@ -1,6 +1,6 @@
 # CC200-iKS data format
 
-Use the three-digit system ID across tables, coordinates and arrays. The scalar table and AO operators are distributed with the repository. Larger arrays are in [versioned ZIP files](https://github.com/STOKES-DOT/CC200-iKS/releases). Unzip the desired ID ranges at the repository root. The files use NumPy NPZ with numeric arrays and can be read with `allow_pickle=False`.
+Use the three-digit system ID across tables, coordinates and arrays. The scalar table and AO operators are distributed with the repository. Larger arrays are in [versioned ZIP files](https://github.com/STOKES-DOT/CC200-iKS/releases/tag/v1.0.0). Unzip the desired ID ranges at the repository root. The files use NumPy NPZ with numeric arrays and can be read with `allow_pickle=False`.
 
 ## Conventions
 

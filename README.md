@@ -19,6 +19,10 @@ Each system has two energy labels, a correlated one-particle density matrix and 
 | [public_sources.csv](public_sources.csv) | Geometry provenance, vertical ionizations, composition groups and benchmark overlaps |
 | [ATTRIBUTION.md](ATTRIBUTION.md) | Original sources, citations, changes and licensing information |
 
+### Downloading the electronic data
+
+The [v1.0.0 release](https://github.com/STOKES-DOT/CC200-iKS/releases/tag/v1.0.0) contains the spin-resolved CC densities and grid derivatives, complete occupied and virtual inverse orbitals, and available HF orbitals and CCSD amplitudes. Each archive covers the inclusive ID range in its filename. See [the download index](DOWNLOADS.md) for individual files, sizes and SHA-256 checksums.
+
 ## Dataset columns
 
 All energies, including the occupation-smearing parameter, are in Hartree. TZ and QZ denote cc-pCVTZ and cc-pCVQZ, respectively. H and He use the corresponding cc-pVTZ and cc-pVQZ bases. The AO basis uses real spherical functions.
