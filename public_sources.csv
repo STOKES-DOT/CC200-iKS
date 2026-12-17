@@ -1,0 +1,201 @@
+System,Source,SourceID,SourceURL,SourceCharge,SourceMultiplicity,VerticalIonization,NeutralParent,CompositionGroup,W4_11Geometry,GeometryNote
+001,XC100,005,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,Be,,Reindexed source XYZ geometry.
+002,XC100,081,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,He,,Reindexed source XYZ geometry.
+003,XC100,088,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,Ne,,Reindexed source XYZ geometry.
+004,XC100,084,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,H.Li,,Reindexed source XYZ geometry.
+005,XC100,067,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,Be.O,,Reindexed source XYZ geometry.
+006,GMTKN55 v2,ALK8/li_me,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALK8/li_me/coord,0,1,no,,C.H.H.H.Li,,Converted from bohr to angstrom.
+007,GMTKN55 v2,NBPRC/nh-bh,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/NBPRC/nh-bh/coord,0,1,no,,B.H.H.N,,Converted from bohr to angstrom.
+008,GMTKN55 v2,PNICO23/13a,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PNICO23/13a/coord,0,1,no,,F.H.H.N,,Converted from bohr to angstrom.
+009,GMTKN55 v2,ALK8/li+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALK8/li%2B/coord,1,1,no,,Li,,Converted from bohr to angstrom.
+010,GMTKN55 v2,G21IP/b+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/b%2B/coord,1,1,no,,B,,Converted from bohr to angstrom.
+011,GMTKN55 v2,PA26/h2op,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PA26/h2op/coord,1,1,no,,H.H.H.O,,Converted from bohr to angstrom.
+012,GMTKN55 v2,PA26/c2h2p,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PA26/c2h2p/coord,1,1,no,,C.C.H.H.H,,Converted from bohr to angstrom.
+013,NIST Handbook,H 2S,https://physics.nist.gov/PhysRefData/Handbook/atomic_number.htm,0,2,no,,H,,Atomic term from the handbook. Atom placed at the origin.
+014,NIST Handbook,Li 2S,https://physics.nist.gov/PhysRefData/Handbook/atomic_number.htm,0,2,no,,Li,,Atomic term from the handbook. Atom placed at the origin.
+015,NIST Handbook,N 4S,https://physics.nist.gov/PhysRefData/Handbook/atomic_number.htm,0,4,no,,N,,Atomic term from the handbook. Atom placed at the origin.
+016,NIST Handbook,O 3P,https://physics.nist.gov/PhysRefData/Handbook/atomic_number.htm,0,3,no,,O,,Atomic term from the handbook. Atom placed at the origin.
+017,GMTKN55 v2,G21IP/b,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/b/coord,0,2,no,,B,,Converted from bohr to angstrom.
+018,GMTKN55 v2,G21IP/c,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/c/coord,0,3,no,,C,,Converted from bohr to angstrom.
+019,GMTKN55 v2,G21IP/f,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/f/coord,0,2,no,,F,,Converted from bohr to angstrom.
+020,GMTKN55 v2,ALKBDE10/bef,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALKBDE10/bef/coord,0,2,no,,Be.F,,Converted from bohr to angstrom.
+021,GMTKN55 v2,G21IP/be+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/be%2B/coord,1,2,no,,Be,,Converted from bohr to angstrom.
+022,GMTKN55 v2,G21IP/IP_73,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_73/coord,1,2,no,,C.O,,Converted from bohr to angstrom.
+023,GMTKN55 v2,G21IP/IP_60,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_60/coord,1,2,no,,H.H.H.N,,Converted from bohr to angstrom.
+024,Published geometry,BF+,https://doi.org/10.1039/C9CP06010C,1,2,no,,B.F,,Reported calculated B-F distance placed along z.
+025,GMTKN55 v2,ALKBDE10/mg,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALKBDE10/mg/coord,0,1,no,,Mg,,Converted from bohr to angstrom.
+026,GMTKN55 v2,MB16-43/NaH,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/MB16-43/NaH/coord,0,1,no,,H.Na,,Converted from bohr to angstrom.
+027,GMTKN55 v2,MB16-43/MgH2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/MB16-43/MgH2/coord,0,1,no,,H.H.Mg,,Converted from bohr to angstrom.
+028,GMTKN55 v2,ALKBDE10/mgs,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALKBDE10/mgs/coord,0,1,no,,Mg.S,,Converted from bohr to angstrom.
+029,GMTKN55 v2,BHROT27/h2s2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/BHROT27/h2s2/coord,0,1,no,,H.H.S.S,,Converted from bohr to angstrom.
+030,GMTKN55 v2,HAL59/PCH,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/HAL59/PCH/coord,0,1,no,,C.H.P,,Converted from bohr to angstrom.
+031,GMTKN55 v2,PNICO23/14a,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PNICO23/14a/coord,0,1,no,,F.H.H.P,,Converted from bohr to angstrom.
+032,GMTKN55 v2,PNICO23/4a,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PNICO23/4a/coord,0,1,no,,Cl.H.H.P,,Converted from bohr to angstrom.
+033,GMTKN55 v2,ALK8/na+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALK8/na%2B/coord,1,1,no,,Na,,Converted from bohr to angstrom.
+034,GMTKN55 v2,G21IP/al+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/al%2B/coord,1,1,no,,Al,,Converted from bohr to angstrom.
+035,GMTKN55 v2,PA26/sih4p,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PA26/sih4p/coord,1,1,no,,H.H.H.H.H.Si,,Converted from bohr to angstrom.
+036,GMTKN55 v2,PA26/hclp,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PA26/hclp/coord,1,1,no,,Cl.H.H,,Converted from bohr to angstrom.
+037,GMTKN55 v2,ALKBDE10/na,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALKBDE10/na/coord,0,2,no,,Na,,Converted from bohr to angstrom.
+038,GMTKN55 v2,G21IP/al,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/al/coord,0,2,no,,Al,,Converted from bohr to angstrom.
+039,GMTKN55 v2,G21EA/EA_si,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_si/coord,0,3,no,,Si,,Converted from bohr to angstrom.
+040,GMTKN55 v2,W4-11/p,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/p/coord,0,4,no,,P,,Converted from bohr to angstrom.
+041,GMTKN55 v2,ALKBDE10/s,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALKBDE10/s/coord,0,3,no,,S,,Converted from bohr to angstrom.
+042,GMTKN55 v2,G21EA/EA_cl,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_cl/coord,0,2,no,,Cl,,Converted from bohr to angstrom.
+043,NIST CCCBDB,MgH,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,2,no,,H.Mg,,Experimental bond length placed along z.
+044,GMTKN55 v2,G21EA/EA_17n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_17n/coord,0,3,no,,H.P,,Converted from bohr to angstrom.
+045,GMTKN55 v2,G21IP/mg+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/mg%2B/coord,1,2,no,,Mg,,Converted from bohr to angstrom.
+046,GMTKN55 v2,G21IP/IP_68,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_68/coord,1,3,no,,H.S,,Converted from bohr to angstrom.
+047,GMTKN55 v2,G21IP/IP_65,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_65/coord,1,2,no,,H.P,,Converted from bohr to angstrom.
+048,GMTKN55 v2,G21IP/IP_70,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_70/coord,1,2,no,,Cl.H,,Converted from bohr to angstrom.
+049,GMTKN55 v2,AHB21/16,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/AHB21/16/coord,-1,1,no,,H.H.H.O.S,,Converted from bohr to angstrom.
+050,GMTKN55 v2,AHB21/15A,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/AHB21/15A/coord,-1,1,no,,H.S,,Converted from bohr to angstrom.
+051,GMTKN55 v2,G21EA/EA_18,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_18/coord,-1,1,no,,H.H.P,,Converted from bohr to angstrom.
+052,GMTKN55 v2,AHB21/7,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/AHB21/7/coord,-1,1,no,,Cl.H.H.S,,Converted from bohr to angstrom.
+053,GMTKN55 v2,AHB21/17,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/AHB21/17/coord,-1,1,no,,F.H.H.S,,Converted from bohr to angstrom.
+054,GMTKN55 v2,AHB21/8,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/AHB21/8/coord,-1,1,no,,Cl.Cl.H,,Converted from bohr to angstrom.
+055,GMTKN55 v2,G21IP/IP_66,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_66/coord,1,1,no,,H.H.P,,Converted from bohr to angstrom.
+056,GMTKN55 v2,PA26/ph3p,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PA26/ph3p/coord,1,1,no,,H.H.H.H.P,,Converted from bohr to angstrom.
+057,GMTKN55 v2,PA26/h2sp,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PA26/h2sp/coord,1,1,no,,H.H.H.S,,Converted from bohr to angstrom.
+058,NIST CCCBDB,MgH,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,2,yes,043,H.Mg,,Experimental bond length placed along z. Vertical cation at the neutral geometry.
+059,GMTKN55 v2,CHB6/23,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/CHB6/23/coord,1,1,no,,H.H.Na.O,,Converted from bohr to angstrom.
+060,NIST CCCBDB,MgF,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,2,yes,131,F.Mg,,Experimental bond length placed along z. Vertical cation at the neutral geometry.
+061,NIST CCCBDB,BCl,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,1,no,,B.Cl,,Experimental bond length placed along z.
+062,NIST CCCBDB,PN,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,1,no,,N.P,,Experimental bond length placed along z.
+063,GMTKN55 v2,AL2X6/al2h6,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/AL2X6/al2h6/coord,0,1,no,,Al.Al.H.H.H.H.H.H,,Converted from bohr to angstrom.
+064,GMTKN55 v2,PNICO23/1,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PNICO23/1/coord,0,1,no,,H.H.H.H.H.H.P.P,,Converted from bohr to angstrom.
+065,NIST CCCBDB,BeS,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,1,no,,Be.S,,Experimental bond length placed along z.
+066,GMTKN55 v2,PNICO23/3a,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PNICO23/3a/coord,0,1,no,,F.F.F.P,,Converted from bohr to angstrom.
+067,GMTKN55 v2,ALK8/na2_h2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALK8/na2_h2/coord,0,1,no,,H.H.Na.Na,,Converted from bohr to angstrom.
+068,NIST CCCBDB,LiCl,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,1,no,,Cl.Li,,Experimental bond length placed along z.
+069,NIST CCCBDB,NaF,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,1,no,,F.Na,,Experimental bond length placed along z.
+070,GMTKN55 v2,ALK8/li_na_h2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALK8/li_na_h2/coord,0,1,no,,H.H.Li.Na,,Converted from bohr to angstrom.
+071,GMTKN55 v2,HAL59/OPH3,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/HAL59/OPH3/coord,0,1,no,,H.H.H.O.P,,Converted from bohr to angstrom.
+072,NIST CCCBDB,LiNa,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,1,no,,Li.Na,,Experimental bond length placed along z.
+073,GMTKN55 v2,AHB21/21,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/AHB21/21/coord,-1,1,no,,C.F.H.H.O.O,,Converted from bohr to angstrom.
+074,GMTKN55 v2,AHB21/9,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/AHB21/9/coord,-1,1,no,,H.H.H.H.N.O,,Converted from bohr to angstrom.
+075,GMTKN55 v2,AHB21/2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/AHB21/2/coord,-1,1,no,,F.H.H.O,,Converted from bohr to angstrom.
+076,GMTKN55 v2,G21EA/EA_12,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_12/coord,-1,1,no,,H.H.N,,Converted from bohr to angstrom.
+077,GMTKN55 v2,AHB21/1,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/AHB21/1/coord,-1,1,no,,F.H.H.H.N,,Converted from bohr to angstrom.
+078,GMTKN55 v2,G21EA/EA_10,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_10/coord,-1,1,no,,C.H.H.H,,Converted from bohr to angstrom.
+079,GMTKN55 v2,G21EA/EA_22,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_22/coord,-1,1,no,,C.N,,Converted from bohr to angstrom.
+080,GMTKN55 v2,G21EA/EA_10n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_10n/coord,0,2,yes,133,C.H.H.H,,Converted from bohr to angstrom. Vertical cation at the neutral geometry.
+081,XC100,092,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,1,1,no,,N.O,,Reindexed source XYZ geometry.
+082,GMTKN55 v2,W4-11/cf,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/cf/coord,0,2,yes,150,C.F,W4-11/cf,Converted from bohr to angstrom. Vertical cation at the neutral geometry.
+083,GMTKN55 v2,PA26/nh3p,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PA26/nh3p/coord,1,1,no,,H.H.H.H.N,,Converted from bohr to angstrom.
+084,GMTKN55 v2,PA26/h2p,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PA26/h2p/coord,1,1,no,,H.H.H,,Converted from bohr to angstrom.
+085,GMTKN55 v2,CHB6/22,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/CHB6/22/coord,1,1,no,,H.H.Li.O,,Converted from bohr to angstrom.
+086,GMTKN55 v2,BHROT27/nh2oh_ecl,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/BHROT27/nh2oh_ecl/coord,0,1,no,,H.H.H.N.O,,Converted from bohr to angstrom.
+087,NIST CCCBDB,HBO,https://cccbdb.nist.gov/geom3x.asp?basis=4&casno=110838&method=62,0,1,no,,B.H.O,,MP3/6-31+G** Cartesian geometry.
+088,GMTKN55 v2,PX13/h2o_2_ts,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PX13/h2o_2_ts/coord,0,1,no,,H.H.H.H.O.O,,Converted from bohr to angstrom.
+089,GMTKN55 v2,BHROT27/nh2oh_st1,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/BHROT27/nh2oh_st1/coord,0,1,no,,H.H.H.N.O,,Converted from bohr to angstrom.
+090,XC100,082,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,H.H.H.N.O,,Reindexed source XYZ geometry.
+091,GMTKN55 v2,PX13/hf_2_ts,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PX13/hf_2_ts/coord,0,1,no,,F.F.H.H,,Converted from bohr to angstrom.
+092,GMTKN55 v2,NBPRC/nh2-bh2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/NBPRC/nh2-bh2/coord,0,1,no,,B.H.H.H.H.N,,Converted from bohr to angstrom.
+093,GMTKN55 v2,PX13/h2o_2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PX13/h2o_2/coord,0,1,no,,H.H.H.H.O.O,,Converted from bohr to angstrom.
+094,GMTKN55 v2,BHROT27/nh2oh_st2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/BHROT27/nh2oh_st2/coord,0,1,no,,H.H.H.N.O,,Converted from bohr to angstrom.
+095,XC100,066,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,Be.H.H,,Reindexed source XYZ geometry.
+096,GMTKN55 v2,PX13/hf_2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PX13/hf_2/coord,0,1,no,,F.F.H.H,,Converted from bohr to angstrom.
+097,GMTKN55 v2,S22/02,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/S22/02/coord,0,1,no,,H.H.H.H.O.O,,Converted from bohr to angstrom.
+098,GMTKN55 v2,PNICO23/15a,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PNICO23/15a/coord,0,1,no,,F.H.H.N,,Converted from bohr to angstrom.
+099,GMTKN55 v2,RG18/hfNe,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/RG18/hfNe/coord,0,1,no,,F.H.Ne,,Converted from bohr to angstrom.
+100,GMTKN55 v2,PNICO23/19a,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/PNICO23/19a/coord,0,1,no,,F.H.H.N,,Converted from bohr to angstrom.
+101,GMTKN55 v2,DC13/be4,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/DC13/be4/coord,0,1,no,,Be.Be.Be.Be,,Converted from bohr to angstrom.
+102,GMTKN55 v2,S66/01,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/S66/01/coord,0,1,no,,H.H.H.H.O.O,,Converted from bohr to angstrom.
+103,van Vaals (1983),LiNC,https://mbp.science.ru.nl/publ/theses/1983-JohannesJacobusvanVaals13Dec1983HighResolutionMolecularBeamStudyofAlkaliCyanides.pdf#page=91,0,1,no,,C.Li.N,,Linear Li-N-C geometry from Table IV.
+104,XC100,086,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,Li.Li.O,,Reindexed source XYZ geometry.
+105,JANAF (1974),LiOH,https://srd.nist.gov/jpcrdreprint/1.3253143.pdf#page=127,0,1,no,,H.Li.O,,Linear Li-O-H model with the assumed 0.97 angstrom O-H length.
+106,GMTKN55 v2,RG18/ne2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/RG18/ne2/coord,0,1,no,,Ne.Ne,,Converted from bohr to angstrom.
+107,XC100,024,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,C.O.O,W4-11/co2,Reindexed source XYZ geometry.
+108,XC100,083,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,B.H.H.H.H.Li,,Reindexed source XYZ geometry.
+109,XC100,033,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,C.H.H.O,W4-11/h2co,Reindexed source XYZ geometry.
+110,XC100,049,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,C.H.H.H.H.O,W4-11/methanol,Reindexed source XYZ geometry.
+111,XC100,047,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,H.H.O.O,W4-11/hooh,Reindexed source XYZ geometry.
+112,XC100,022,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,C.H.H.H.H,W4-11/ch4,Reindexed source XYZ geometry.
+113,XC100,007,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,B.F,W4-11/bf,Reindexed source XYZ geometry.
+114,XC100,012,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,C.C.H.H,W4-11/c2h2,Reindexed source XYZ geometry.
+115,NIST CCCBDB,C3,https://cccbdb.nist.gov/exp2x.asp?casno=12075353&charge=0,0,1,no,,C.C.C,,Linear experimental geometry.
+116,XC100,052,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,N.N.O,W4-11/n2o,Reindexed source XYZ geometry.
+117,XC100,010,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,B.H.H.H,W4-11/bh3,Reindexed source XYZ geometry.
+118,XC100,014,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,C.C.H.H.H.H,W4-11/c2h4,Reindexed source XYZ geometry.
+119,GMTKN55 v2,RG18/ne3,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/RG18/ne3/coord,0,1,no,,Ne.Ne.Ne,,Converted from bohr to angstrom.
+120,GMTKN55 v2,ALKBDE10/beo,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALKBDE10/beo/coord,0,1,no,,Be.O,,Converted from bohr to angstrom.
+121,GMTKN55 v2,MB16-43/BeH2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/MB16-43/BeH2/coord,0,1,no,,Be.H.H,,Converted from bohr to angstrom.
+122,XC100,054,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,H.H.H.N,W4-11/nh3,Reindexed source XYZ geometry.
+123,ASE G2-1,LiH,https://gitlab.com/ase/ase/-/blob/3.24.0/ase/data/g2_1.py,0,1,no,,H.Li,,LiH coordinates from ASE 3.24.0.
+124,XC100,006,https://github.com/ZimmermanGroup/XC100/blob/8cfcad40210838d93e09a4868f118f9df45cc639/XC100_structures.zip,0,1,no,,Be.F.F,W4-11/bef2,Reindexed source XYZ geometry.
+125,GMTKN55 v2,W4-11/nh,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/nh/coord,0,3,no,,H.N,W4-11/nh,Converted from bohr to angstrom.
+126,GMTKN55 v2,W4-11/oh,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/oh/coord,0,2,no,,H.O,W4-11/oh,Converted from bohr to angstrom.
+127,GMTKN55 v2,W4-11/ch2-trip,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/ch2-trip/coord,0,3,no,,C.H.H,W4-11/ch2-trip,Converted from bohr to angstrom.
+128,GMTKN55 v2,W4-11/nh2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/nh2/coord,0,2,no,,H.H.N,W4-11/nh2,Converted from bohr to angstrom.
+129,NIST CCCBDB,BeH,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,2,no,,Be.H,,Experimental bond length placed along z.
+130,NIST CCCBDB,BO,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,2,no,,B.O,,Experimental bond length placed along z.
+131,NIST CCCBDB,MgF,https://cccbdb.nist.gov/diatomicexpbondx.asp,0,2,no,,F.Mg,,Experimental bond length placed along z.
+132,NIST CCCBDB,BH2,https://cccbdb.nist.gov/expgeom2x.asp?casno=14452643,0,2,no,,B.H.H,,Cartesian coordinates from B-H lengths and H-B-H angle.
+133,GMTKN55 v2,G21EA/EA_10n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_10n/coord,0,2,no,,C.H.H.H,,Converted from bohr to angstrom.
+134,GMTKN55 v2,W4-11/hco,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/hco/coord,0,2,no,,C.H.O,W4-11/hco,Converted from bohr to angstrom.
+135,GMTKN55 v2,G21IP/o+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/o%2B/coord,1,4,no,,O,,Converted from bohr to angstrom.
+136,GMTKN55 v2,G21IP/s+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/s%2B/coord,1,4,no,,S,,Converted from bohr to angstrom.
+137,GMTKN55 v2,G21IP/IP_61,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_61/coord,1,3,no,,H.O,,Converted from bohr to angstrom.
+138,GMTKN55 v2,G21IP/IP_62,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_62/coord,1,2,no,,H.H.O,,Converted from bohr to angstrom.
+139,GMTKN55 v2,G21IP/IP_67,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_67/coord,1,2,no,,H.H.H.P,,Converted from bohr to angstrom.
+140,GMTKN55 v2,SIE4x4/he+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/SIE4x4/he%2B/coord,1,2,no,,He,,Converted from bohr to angstrom.
+141,GMTKN55 v2,SIE4x4/h2+_1.0,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/SIE4x4/h2%2B_1.0/coord,1,2,no,,H.H,,Converted from bohr to angstrom.
+142,GMTKN55 v2,SIE4x4/he2+_1.0,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/SIE4x4/he2%2B_1.0/coord,1,2,no,,He.He,,Converted from bohr to angstrom.
+143,GMTKN55 v2,G21EA/EA_18n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_18n/coord,0,2,no,,H.H.P,,Converted from bohr to angstrom.
+144,GMTKN55 v2,W4-11/hoo,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/hoo/coord,0,2,no,,H.O.O,W4-11/hoo,Converted from bohr to angstrom.
+145,GMTKN55 v2,W4-11/n2h,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/n2h/coord,0,2,no,,H.N.N,W4-11/n2h,Converted from bohr to angstrom.
+146,NIST CCCBDB,AlH2,https://cccbdb.nist.gov/exp2x.asp?casno=14457659&charge=0,0,2,no,,Al.H.H,,Cartesian geometry of AlH2.
+147,Published geometry,H2S+,https://academic.oup.com/mnras/article/480/3/3483/5067313,1,2,no,,H.H.S,,Reported CCSD(T)/cc-pV(T+d)Z geometry.
+148,GMTKN55 v2,G21EA/EA_14n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_14n/coord,0,2,no,,H.Si,,Converted from bohr to angstrom.
+149,GMTKN55 v2,G21IP/IP_59,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_59/coord,1,2,no,,C.H.H.H.H,,Converted from bohr to angstrom.
+150,GMTKN55 v2,W4-11/cf,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/cf/coord,0,2,no,,C.F,W4-11/cf,Converted from bohr to angstrom.
+151,GMTKN55 v2,W4-11/of,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/of/coord,0,2,no,,F.O,W4-11/of,Converted from bohr to angstrom.
+152,GMTKN55 v2,W4-11/bn3pi,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/bn3pi/coord,0,3,no,,B.N,W4-11/bn3pi,Converted from bohr to angstrom.
+153,GMTKN55 v2,W4-11/hs,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/hs/coord,0,2,no,,H.S,W4-11/hs,Converted from bohr to angstrom.
+154,GMTKN55 v2,W4-11/o2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/o2/coord,0,3,no,,O.O,W4-11/o2,Converted from bohr to angstrom.
+155,GMTKN55 v2,W4-11/bh,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/W4-11/bh/coord,0,1,yes,,B.H,W4-11/bh,Converted from bohr to angstrom. Vertical cation at the neutral geometry.
+156,GMTKN55 v2,G21EA/EA_15,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_15/coord,-1,2,no,,H.H.Si,,Converted from bohr to angstrom.
+157,GMTKN55 v2,G21EA/EA_13n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_13n/coord,0,2,no,,H.O,,Converted from bohr to angstrom.
+158,GMTKN55 v2,G21IP/IP_64,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_64/coord,1,2,no,,H.H.H.H.Si,,Converted from bohr to angstrom.
+159,GMTKN55 v2,G21EA/EA_21,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_21/coord,-1,3,no,,N.O,,Converted from bohr to angstrom.
+160,GMTKN55 v2,G21EA/EA_11n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_11n/coord,0,3,no,,H.N,,Converted from bohr to angstrom.
+161,GMTKN55 v2,G21IP/IP_n65,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_n65/coord,0,3,no,,H.P,,Converted from bohr to angstrom.
+162,GMTKN55 v2,YBDE18/ch2,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/YBDE18/ch2/coord,0,3,no,,C.H.H,,Converted from bohr to angstrom.
+163,GMTKN55 v2,G21IP/f+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/f%2B/coord,1,3,no,,F,,Converted from bohr to angstrom.
+164,GMTKN55 v2,G21EA/EA_si-,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_si-/coord,-1,4,no,,Si,,Converted from bohr to angstrom.
+165,GMTKN55 v2,G21EA/EA_17,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_17/coord,-1,2,no,,H.P,,Converted from bohr to angstrom.
+166,GMTKN55 v2,ALKBDE10/nao,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALKBDE10/nao/coord,0,2,no,,Na.O,,Converted from bohr to angstrom.
+167,GMTKN55 v2,G21IP/c+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/c%2B/coord,1,2,no,,C,,Converted from bohr to angstrom.
+168,GMTKN55 v2,G21EA/EA_8,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_8/coord,-1,3,no,,C.H,,Converted from bohr to angstrom.
+169,GMTKN55 v2,G21IP/37,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/37/coord,0,3,no,,O.O,,Converted from bohr to angstrom.
+170,GMTKN55 v2,G21IP/n+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/n%2B/coord,1,3,no,,N,,Converted from bohr to angstrom.
+171,GMTKN55 v2,G21EA/EA_c-,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_c-/coord,-1,4,no,,C,,Converted from bohr to angstrom.
+172,GMTKN55 v2,G21EA/EA_s-,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_s-/coord,-1,2,no,,S,,Converted from bohr to angstrom.
+173,GMTKN55 v2,G21EA/EA_21n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_21n/coord,0,2,no,,N.O,,Converted from bohr to angstrom.
+174,GMTKN55 v2,G21IP/cl+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/cl%2B/coord,1,3,no,,Cl,,Converted from bohr to angstrom.
+175,GMTKN55 v2,G21EA/EA_20,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_20/coord,-1,2,no,,O.O,,Converted from bohr to angstrom.
+176,GMTKN55 v2,RC21/7p6,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/RC21/7p6/coord,0,2,no,,H.O,,Converted from bohr to angstrom.
+177,GMTKN55 v2,G21IP/IP_63,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_63/coord,1,2,no,,F.H,,Converted from bohr to angstrom.
+178,GMTKN55 v2,G21EA/EA_p-,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_p-/coord,-1,3,no,,P,,Converted from bohr to angstrom.
+179,GMTKN55 v2,G21EA/EA_11,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_11/coord,-1,2,no,,H.N,,Converted from bohr to angstrom.
+180,GMTKN55 v2,ALKBDE10/lio,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/ALKBDE10/lio/coord,0,2,no,,Li.O,,Converted from bohr to angstrom.
+181,GMTKN55 v2,G21IP/IP_80,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_80/coord,1,2,no,,C.S,,Converted from bohr to angstrom.
+182,GMTKN55 v2,G21EA/EA_14,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_14/coord,-1,3,no,,H.Si,,Converted from bohr to angstrom.
+183,GMTKN55 v2,G21IP/p+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/p%2B/coord,1,3,no,,P,,Converted from bohr to angstrom.
+184,GMTKN55 v2,G21EA/EA_9,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_9/coord,-1,2,no,,C.H.H,,Converted from bohr to angstrom.
+185,GMTKN55 v2,G21EA/EA_8n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_8n/coord,0,2,no,,C.H,,Converted from bohr to angstrom.
+186,GMTKN55 v2,G21EA/EA_9n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_9n/coord,0,3,no,,C.H.H,,Converted from bohr to angstrom.
+187,GMTKN55 v2,G21EA/EA_o-,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_o-/coord,-1,2,no,,O,,Converted from bohr to angstrom.
+188,GMTKN55 v2,G21EA/EA_16n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_16n/coord,0,2,no,,H.H.H.Si,,Converted from bohr to angstrom.
+189,GMTKN55 v2,G21IP/137,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/137/coord,0,2,no,,H.S,,Converted from bohr to angstrom.
+190,GMTKN55 v2,HEAVYSB11/sh,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/HEAVYSB11/sh/coord,0,2,no,,H.S,,Converted from bohr to angstrom.
+191,GMTKN55 v2,G21EA/EA_12n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_12n/coord,0,2,no,,H.H.N,,Converted from bohr to angstrom.
+192,GMTKN55 v2,G21EA/EA_22n,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21EA/EA_22n/coord,0,2,no,,C.N,,Converted from bohr to angstrom.
+193,GMTKN55 v2,G21IP/IP_71,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_71/coord,1,2,no,,C.C.H.H,,Converted from bohr to angstrom.
+194,GMTKN55 v2,G21IP/si+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/si%2B/coord,1,2,no,,Si,,Converted from bohr to angstrom.
+195,GMTKN55 v2,G21IP/IP_75,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_75/coord,1,2,no,,O.O,,Converted from bohr to angstrom.
+196,GMTKN55 v2,G21IP/IP_74,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/G21IP/IP_74/coord,1,2,no,,N.N,,Converted from bohr to angstrom.
+197,GMTKN55 v2,RSE43/P1,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/RSE43/P1/coord,0,2,no,,C.H.H.H,,Converted from bohr to angstrom.
+198,GMTKN55 v2,RSE43/P20,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/RSE43/P20/coord,0,2,no,,C.F.H.H,,Converted from bohr to angstrom.
+199,GMTKN55 v2,SIE4x4/h2+_1.5,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/SIE4x4/h2%2B_1.5/coord,1,2,no,,H.H,,Converted from bohr to angstrom.
+200,GMTKN55 v2,SIE4x4/h2o+,https://github.com/grimme-lab/GMTKN55/blob/ccabc16c8c4677fc60c19870ae96ac25405844a2/SIE4x4/h2o%2B/coord,1,2,no,,H.H.O,,Converted from bohr to angstrom.
