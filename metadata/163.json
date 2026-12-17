@@ -1,0 +1,373 @@
+{
+  "system": "163",
+  "symbols": [
+    "F"
+  ],
+  "charge": 1,
+  "spin": 2,
+  "nalpha": 5,
+  "nbeta": 3,
+  "nao": 84,
+  "ao_labels": [
+    "0 F 1s    ",
+    "0 F 2s    ",
+    "0 F 3s    ",
+    "0 F 4s    ",
+    "0 F 5s    ",
+    "0 F 6s    ",
+    "0 F 7s    ",
+    "0 F 8s    ",
+    "0 F 2px   ",
+    "0 F 2py   ",
+    "0 F 2pz   ",
+    "0 F 3px   ",
+    "0 F 3py   ",
+    "0 F 3pz   ",
+    "0 F 4px   ",
+    "0 F 4py   ",
+    "0 F 4pz   ",
+    "0 F 5px   ",
+    "0 F 5py   ",
+    "0 F 5pz   ",
+    "0 F 6px   ",
+    "0 F 6py   ",
+    "0 F 6pz   ",
+    "0 F 7px   ",
+    "0 F 7py   ",
+    "0 F 7pz   ",
+    "0 F 8px   ",
+    "0 F 8py   ",
+    "0 F 8pz   ",
+    "0 F 3dxy  ",
+    "0 F 3dyz  ",
+    "0 F 3dz^2 ",
+    "0 F 3dxz  ",
+    "0 F 3dx2-y2",
+    "0 F 4dxy  ",
+    "0 F 4dyz  ",
+    "0 F 4dz^2 ",
+    "0 F 4dxz  ",
+    "0 F 4dx2-y2",
+    "0 F 5dxy  ",
+    "0 F 5dyz  ",
+    "0 F 5dz^2 ",
+    "0 F 5dxz  ",
+    "0 F 5dx2-y2",
+    "0 F 6dxy  ",
+    "0 F 6dyz  ",
+    "0 F 6dz^2 ",
+    "0 F 6dxz  ",
+    "0 F 6dx2-y2",
+    "0 F 7dxy  ",
+    "0 F 7dyz  ",
+    "0 F 7dz^2 ",
+    "0 F 7dxz  ",
+    "0 F 7dx2-y2",
+    "0 F 4f-3  ",
+    "0 F 4f-2  ",
+    "0 F 4f-1  ",
+    "0 F 4f+0  ",
+    "0 F 4f+1  ",
+    "0 F 4f+2  ",
+    "0 F 4f+3  ",
+    "0 F 5f-3  ",
+    "0 F 5f-2  ",
+    "0 F 5f-1  ",
+    "0 F 5f+0  ",
+    "0 F 5f+1  ",
+    "0 F 5f+2  ",
+    "0 F 5f+3  ",
+    "0 F 6f-3  ",
+    "0 F 6f-2  ",
+    "0 F 6f-1  ",
+    "0 F 6f+0  ",
+    "0 F 6f+1  ",
+    "0 F 6f+2  ",
+    "0 F 6f+3  ",
+    "0 F 5g-4  ",
+    "0 F 5g-3  ",
+    "0 F 5g-2  ",
+    "0 F 5g-1  ",
+    "0 F 5g+0  ",
+    "0 F 5g+1  ",
+    "0 F 5g+2  ",
+    "0 F 5g+3  ",
+    "0 F 5g+4  "
+  ],
+  "cartesian_nao": 104,
+  "basis": {
+    "F": [
+      [
+        0,
+        [
+          74530.0,
+          9.5e-05,
+          -2.2e-05
+        ],
+        [
+          11170.0,
+          0.000738,
+          -0.000172
+        ],
+        [
+          2543.0,
+          0.003858,
+          -0.000891
+        ],
+        [
+          721.0,
+          0.015926,
+          -0.003748
+        ],
+        [
+          235.9,
+          0.054289,
+          -0.012862
+        ],
+        [
+          85.6,
+          0.149513,
+          -0.038061
+        ],
+        [
+          33.55,
+          0.308252,
+          -0.086239
+        ],
+        [
+          13.93,
+          0.394853,
+          -0.155865
+        ],
+        [
+          5.915,
+          0.211031,
+          -0.110914
+        ]
+      ],
+      [
+        0,
+        [
+          1.843,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          0.7124,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          0.2637,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          16.319,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          43.784,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          117.472,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          80.39,
+          0.006347
+        ],
+        [
+          18.63,
+          0.044204
+        ],
+        [
+          5.694,
+          0.168514
+        ]
+      ],
+      [
+        1,
+        [
+          1.953,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          0.6702,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          0.2166,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          18.119,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          53.505,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          158.001,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          5.014,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          1.725,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          0.586,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          18.943,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          72.798,
+          1.0
+        ]
+      ],
+      [
+        3,
+        [
+          3.562,
+          1.0
+        ]
+      ],
+      [
+        3,
+        [
+          1.148,
+          1.0
+        ]
+      ],
+      [
+        3,
+        [
+          25.161,
+          1.0
+        ]
+      ],
+      [
+        4,
+        [
+          2.376,
+          1.0
+        ]
+      ]
+    ]
+  },
+  "basis_by_symbol": {
+    "F": "cc-pCVQZ"
+  },
+  "units": {
+    "coords": "bohr",
+    "weights": "bohr^3",
+    "rho": "bohr^-3",
+    "grad_rho": "bohr^-4",
+    "laplacian_rho": "bohr^-5",
+    "energy": "Hartree"
+  },
+  "pyscf_version": "2.13.0",
+  "method": "UCCSD(T)",
+  "frozen_core": false,
+  "density_method": "CCSD(T)/Lambda",
+  "density_orbital_relaxation": false,
+  "density_grid_level": 5,
+  "density_grid_points": 43880,
+  "inverse_grid_points": 28836,
+  "temperature_hartree": 0.0,
+  "nuclear_repulsion_hartree": 0,
+  "inverse_diagnostics": {
+    "method": "density_match",
+    "temperature_hartree": 0.0,
+    "grid_level": 4,
+    "relative_density_l2": 0.0029364244625708067,
+    "orbital_gap_hartree": 0.05546698530326699,
+    "iterations": 345,
+    "gradient_norm": 1.5941615951050988e-06,
+    "valid": true,
+    "converged": true,
+    "spectral_converged": true,
+    "density_l2_tolerance": 0.012
+  },
+  "inverse_wu_yang_hartree": 98.84285565082925,
+  "scoring_density_kind": "correlated_spin_density",
+  "cvqz_reference_xc_energy_hartree": -9.90410109305546,
+  "cvtq_reference_xc_energy_hartree": -9.917770611329331,
+  "cvqz_total_energy_hartree": -99.07829095668465,
+  "cvtz_total_energy_hartree": -99.05135922611326,
+  "cvtq_total_energy_hartree": -99.09196047495853,
+  "TZ": {
+    "e_hf_hartree": -98.83056417683218,
+    "e_ccsd_hartree": -99.04897016864422,
+    "e_triples_hartree": -0.0023890574690393577,
+    "total_energy_hartree": -99.05135922611326,
+    "hf_spin_square": 2.0051083302109496,
+    "basis_by_symbol": {
+      "F": "cc-pCVTZ"
+    }
+  },
+  "QZ": {
+    "e_hf_hartree": -98.83876360458383,
+    "e_ccsd_hartree": -99.07544091280727,
+    "e_triples_hartree": -0.0028500438773909186,
+    "total_energy_hartree": -99.07829095668465,
+    "hf_spin_square": 2.005297833621602,
+    "basis_by_symbol": {
+      "F": "cc-pCVQZ"
+    }
+  }
+}

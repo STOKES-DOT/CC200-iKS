@@ -1,0 +1,564 @@
+{
+  "system": "117",
+  "symbols": [
+    "B",
+    "H",
+    "H",
+    "H"
+  ],
+  "charge": 0,
+  "spin": 0,
+  "nalpha": 4,
+  "nbeta": 4,
+  "nao": 174,
+  "ao_labels": [
+    "0 B 1s    ",
+    "0 B 2s    ",
+    "0 B 3s    ",
+    "0 B 4s    ",
+    "0 B 5s    ",
+    "0 B 6s    ",
+    "0 B 7s    ",
+    "0 B 8s    ",
+    "0 B 2px   ",
+    "0 B 2py   ",
+    "0 B 2pz   ",
+    "0 B 3px   ",
+    "0 B 3py   ",
+    "0 B 3pz   ",
+    "0 B 4px   ",
+    "0 B 4py   ",
+    "0 B 4pz   ",
+    "0 B 5px   ",
+    "0 B 5py   ",
+    "0 B 5pz   ",
+    "0 B 6px   ",
+    "0 B 6py   ",
+    "0 B 6pz   ",
+    "0 B 7px   ",
+    "0 B 7py   ",
+    "0 B 7pz   ",
+    "0 B 8px   ",
+    "0 B 8py   ",
+    "0 B 8pz   ",
+    "0 B 3dxy  ",
+    "0 B 3dyz  ",
+    "0 B 3dz^2 ",
+    "0 B 3dxz  ",
+    "0 B 3dx2-y2",
+    "0 B 4dxy  ",
+    "0 B 4dyz  ",
+    "0 B 4dz^2 ",
+    "0 B 4dxz  ",
+    "0 B 4dx2-y2",
+    "0 B 5dxy  ",
+    "0 B 5dyz  ",
+    "0 B 5dz^2 ",
+    "0 B 5dxz  ",
+    "0 B 5dx2-y2",
+    "0 B 6dxy  ",
+    "0 B 6dyz  ",
+    "0 B 6dz^2 ",
+    "0 B 6dxz  ",
+    "0 B 6dx2-y2",
+    "0 B 7dxy  ",
+    "0 B 7dyz  ",
+    "0 B 7dz^2 ",
+    "0 B 7dxz  ",
+    "0 B 7dx2-y2",
+    "0 B 4f-3  ",
+    "0 B 4f-2  ",
+    "0 B 4f-1  ",
+    "0 B 4f+0  ",
+    "0 B 4f+1  ",
+    "0 B 4f+2  ",
+    "0 B 4f+3  ",
+    "0 B 5f-3  ",
+    "0 B 5f-2  ",
+    "0 B 5f-1  ",
+    "0 B 5f+0  ",
+    "0 B 5f+1  ",
+    "0 B 5f+2  ",
+    "0 B 5f+3  ",
+    "0 B 6f-3  ",
+    "0 B 6f-2  ",
+    "0 B 6f-1  ",
+    "0 B 6f+0  ",
+    "0 B 6f+1  ",
+    "0 B 6f+2  ",
+    "0 B 6f+3  ",
+    "0 B 5g-4  ",
+    "0 B 5g-3  ",
+    "0 B 5g-2  ",
+    "0 B 5g-1  ",
+    "0 B 5g+0  ",
+    "0 B 5g+1  ",
+    "0 B 5g+2  ",
+    "0 B 5g+3  ",
+    "0 B 5g+4  ",
+    "1 H 1s    ",
+    "1 H 2s    ",
+    "1 H 3s    ",
+    "1 H 4s    ",
+    "1 H 2px   ",
+    "1 H 2py   ",
+    "1 H 2pz   ",
+    "1 H 3px   ",
+    "1 H 3py   ",
+    "1 H 3pz   ",
+    "1 H 4px   ",
+    "1 H 4py   ",
+    "1 H 4pz   ",
+    "1 H 3dxy  ",
+    "1 H 3dyz  ",
+    "1 H 3dz^2 ",
+    "1 H 3dxz  ",
+    "1 H 3dx2-y2",
+    "1 H 4dxy  ",
+    "1 H 4dyz  ",
+    "1 H 4dz^2 ",
+    "1 H 4dxz  ",
+    "1 H 4dx2-y2",
+    "1 H 4f-3  ",
+    "1 H 4f-2  ",
+    "1 H 4f-1  ",
+    "1 H 4f+0  ",
+    "1 H 4f+1  ",
+    "1 H 4f+2  ",
+    "1 H 4f+3  ",
+    "2 H 1s    ",
+    "2 H 2s    ",
+    "2 H 3s    ",
+    "2 H 4s    ",
+    "2 H 2px   ",
+    "2 H 2py   ",
+    "2 H 2pz   ",
+    "2 H 3px   ",
+    "2 H 3py   ",
+    "2 H 3pz   ",
+    "2 H 4px   ",
+    "2 H 4py   ",
+    "2 H 4pz   ",
+    "2 H 3dxy  ",
+    "2 H 3dyz  ",
+    "2 H 3dz^2 ",
+    "2 H 3dxz  ",
+    "2 H 3dx2-y2",
+    "2 H 4dxy  ",
+    "2 H 4dyz  ",
+    "2 H 4dz^2 ",
+    "2 H 4dxz  ",
+    "2 H 4dx2-y2",
+    "2 H 4f-3  ",
+    "2 H 4f-2  ",
+    "2 H 4f-1  ",
+    "2 H 4f+0  ",
+    "2 H 4f+1  ",
+    "2 H 4f+2  ",
+    "2 H 4f+3  ",
+    "3 H 1s    ",
+    "3 H 2s    ",
+    "3 H 3s    ",
+    "3 H 4s    ",
+    "3 H 2px   ",
+    "3 H 2py   ",
+    "3 H 2pz   ",
+    "3 H 3px   ",
+    "3 H 3py   ",
+    "3 H 3pz   ",
+    "3 H 4px   ",
+    "3 H 4py   ",
+    "3 H 4pz   ",
+    "3 H 3dxy  ",
+    "3 H 3dyz  ",
+    "3 H 3dz^2 ",
+    "3 H 3dxz  ",
+    "3 H 3dx2-y2",
+    "3 H 4dxy  ",
+    "3 H 4dyz  ",
+    "3 H 4dz^2 ",
+    "3 H 4dxz  ",
+    "3 H 4dx2-y2",
+    "3 H 4f-3  ",
+    "3 H 4f-2  ",
+    "3 H 4f-1  ",
+    "3 H 4f+0  ",
+    "3 H 4f+1  ",
+    "3 H 4f+2  ",
+    "3 H 4f+3  "
+  ],
+  "cartesian_nao": 209,
+  "basis": {
+    "B": [
+      [
+        0,
+        [
+          23870.0,
+          8.8e-05,
+          -1.8e-05
+        ],
+        [
+          3575.0,
+          0.000687,
+          -0.000139
+        ],
+        [
+          812.8,
+          0.0036,
+          -0.000725
+        ],
+        [
+          229.7,
+          0.014949,
+          -0.003063
+        ],
+        [
+          74.69,
+          0.051435,
+          -0.010581
+        ],
+        [
+          26.81,
+          0.143302,
+          -0.031365
+        ],
+        [
+          10.32,
+          0.300935,
+          -0.071012
+        ],
+        [
+          4.178,
+          0.403526,
+          -0.132103
+        ],
+        [
+          1.727,
+          0.22534,
+          -0.123072
+        ]
+      ],
+      [
+        0,
+        [
+          0.4704,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          0.1896,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          0.07394,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          4.864,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          13.288,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          36.304,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          22.26,
+          0.005095
+        ],
+        [
+          5.058,
+          0.033206
+        ],
+        [
+          1.487,
+          0.132314
+        ]
+      ],
+      [
+        1,
+        [
+          0.5071,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          0.1812,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          0.06463,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          5.489,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          16.302,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          48.418,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          1.11,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          0.402,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          0.145,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          6.64,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          24.462,
+          1.0
+        ]
+      ],
+      [
+        3,
+        [
+          0.882,
+          1.0
+        ]
+      ],
+      [
+        3,
+        [
+          0.311,
+          1.0
+        ]
+      ],
+      [
+        3,
+        [
+          18.794,
+          1.0
+        ]
+      ],
+      [
+        4,
+        [
+          0.673,
+          1.0
+        ]
+      ]
+    ],
+    "H": [
+      [
+        0,
+        [
+          82.64,
+          0.002006
+        ],
+        [
+          12.41,
+          0.015343
+        ],
+        [
+          2.824,
+          0.075579
+        ]
+      ],
+      [
+        0,
+        [
+          0.7977,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          0.2581,
+          1.0
+        ]
+      ],
+      [
+        0,
+        [
+          0.08989,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          2.292,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          0.838,
+          1.0
+        ]
+      ],
+      [
+        1,
+        [
+          0.292,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          2.062,
+          1.0
+        ]
+      ],
+      [
+        2,
+        [
+          0.662,
+          1.0
+        ]
+      ],
+      [
+        3,
+        [
+          1.397,
+          1.0
+        ]
+      ]
+    ]
+  },
+  "basis_by_symbol": {
+    "H": "cc-pVQZ",
+    "B": "cc-pCVQZ"
+  },
+  "units": {
+    "coords": "bohr",
+    "weights": "bohr^3",
+    "rho": "bohr^-3",
+    "grad_rho": "bohr^-4",
+    "laplacian_rho": "bohr^-5",
+    "energy": "Hartree"
+  },
+  "pyscf_version": "2.13.0",
+  "method": "RCCSD(T)",
+  "frozen_core": false,
+  "density_method": "CCSD(T)/Lambda",
+  "density_orbital_relaxation": false,
+  "density_grid_level": 5,
+  "density_grid_points": 113784,
+  "inverse_grid_points": 113784,
+  "temperature_hartree": 0.0,
+  "nuclear_repulsion_hartree": 7.44114495419438,
+  "inverse_diagnostics": {
+    "method": "kspies_regularized_wu_yang",
+    "guide": "pbe",
+    "raw_relative_density_l2": 0.00012920471201120846,
+    "raw_relative_density_l1": 0.0001855170405327184,
+    "orbital_gap_hartree": 0.21388058524741915,
+    "regularization": 1e-06,
+    "iterations": 9,
+    "gradient_max_abs": 1.73909847199627e-10,
+    "potential_basis_size": 1728,
+    "auxiliary_midpoint_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "valid": true,
+    "converged": true,
+    "raw_density_l2_tolerance": 0.001
+  },
+  "inverse_wu_yang_hartree": 26.420681650817837,
+  "scoring_density_kind": "inverse_ks_determinant",
+  "cvqz_reference_xc_energy_hartree": -5.12194483952176,
+  "cvtq_reference_xc_energy_hartree": -5.128572166880986,
+  "cvqz_total_energy_hartree": -26.59630259144498,
+  "cvtz_total_energy_hartree": -26.58530098343305,
+  "cvtq_total_energy_hartree": -26.602929918804207,
+  "TZ": {
+    "e_hf_hartree": -26.4002390771768,
+    "e_ccsd_hartree": -26.582495991863222,
+    "e_triples_hartree": -0.0028049915698267437,
+    "total_energy_hartree": -26.58530098343305,
+    "hf_spin_square": 0.0,
+    "basis_by_symbol": {
+      "B": "cc-pCVTZ",
+      "H": "cc-pVTZ"
+    }
+  },
+  "QZ": {
+    "e_hf_hartree": -26.402158792140902,
+    "e_ccsd_hartree": -26.593176773709146,
+    "e_triples_hartree": -0.0031258177358355374,
+    "total_energy_hartree": -26.59630259144498,
+    "hf_spin_square": 0.0,
+    "basis_by_symbol": {
+      "H": "cc-pVQZ",
+      "B": "cc-pCVQZ"
+    }
+  }
+}
